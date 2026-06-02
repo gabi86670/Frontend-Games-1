@@ -1,0 +1,181 @@
+/* helps push footer down */
+/* everything is contained in root */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  height: 80px;
+  width: 100%;
+  position: fixed;
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #eeeeee;
+  top: 0;
+  left: 0;
+}
+
+.logo {
+  margin: 15px;
+}
+
+.links {
+  margin-right: 15px;
+  display: flex;
+  gap: 20px;
+  font-size: 1.2rem;
+}
+
+.nav-mobile {
+  display: none;
+}
+
+@media (max-width: 800px) {
+  .nav-desktop {
+    display: none;
+  }
+
+  .nav-mobile {
+    display: flex;
+  }
+}
+
+main {
+  margin-top: 80px; 
+  /* amrgin top same as header height */
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer {
+  height: 50px;
+  width: 100%;
+  background-color: #999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  margin: 0;
+}
+
+.snake-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* so title of snake is above the grid */
+  flex-direction: column; 
+}
+
+.snake {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  /* gap: 10px; */
+  gap: 0;
+}
+
+.cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 35px;
+  width: 35px;
+
+  cursor: pointer;
+  border: 1px solid #333333;
+  margin: 0;
+}
+
+.cell:hover {
+  background-color: grey;
+}
+
+.hanoi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.towers {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 40px;
+
+  height: 250px;
+}
+
+.rod {
+  height: 250px;
+  width: 120px;
+
+  border: 1px solid #333;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+
+  justify-content: flex-start;
+}
+
+.disk {
+  height: 20px;
+  background-color: black;
+  margin: 2px;
+}
+
+.gridMem {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.conveyorCont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.conveyor {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 50px;
+
+}
+
+.tictacClass {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.tictac {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+
+  justify-content: center;
+  align-items: center;
+
+  margin-top: 50px;
+}
